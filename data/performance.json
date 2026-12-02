@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-02T15:56:50.149571",
-  "open_positions": 6,
-  "total_settled": 1576,
+  "updated": "2026-12-02T17:50:56.414701",
+  "open_positions": 7,
+  "total_settled": 1578,
   "equity_curve": [
     {
       "date": "2026-08-04",
@@ -6306,6 +6306,14 @@
     {
       "date": "2026-12-02",
       "equity": 40.0813
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 40.2286
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 40.2875
     }
   ],
   "strategies": {
@@ -6370,14 +6378,14 @@
       "net_after_tax": 24.8923
     },
     "iron_condor": {
-      "trades": 843,
-      "wins": 806,
-      "gross_win": 49.323899999999995,
+      "trades": 845,
+      "wins": 808,
+      "gross_win": 49.5301,
       "gross_loss": -9.8727,
-      "net": 39.4512,
+      "net": 39.6574,
       "win_rate": 95.6,
-      "profit_factor": 5.0,
-      "net_after_tax": 27.6158
+      "profit_factor": 5.02,
+      "net_after_tax": 27.7602
     },
     "broken_wing_butterfly": {
       "trades": 307,
