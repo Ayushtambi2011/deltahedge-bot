@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11T10:19:14.953240",
-  "open_positions": 4,
-  "total_settled": 1652,
+  "updated": "2026-12-11T20:18:23.387607",
+  "open_positions": 1,
+  "total_settled": 1655,
   "equity_curve": [
     {
       "date": "2026-08-04",
@@ -6585,31 +6585,43 @@
     },
     {
       "date": "2026-12-11",
-      "equity": 33.3455
+      "equity": 33.3268
     },
     {
       "date": "2026-12-11",
-      "equity": 33.8423
+      "equity": 33.1097
     },
     {
       "date": "2026-12-11",
-      "equity": 33.8671
+      "equity": 33.1626
     },
     {
       "date": "2026-12-11",
-      "equity": 33.956
+      "equity": 33.2672
     },
     {
       "date": "2026-12-11",
-      "equity": 33.8728
+      "equity": 33.764
     },
     {
       "date": "2026-12-11",
-      "equity": 33.854
+      "equity": 33.7888
     },
     {
       "date": "2026-12-11",
-      "equity": 33.7209
+      "equity": 33.8777
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 33.7945
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 33.7757
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 33.6426
     }
   ],
   "strategies": {
@@ -6644,14 +6656,14 @@
       "net_after_tax": -6.0698
     },
     "iron_condor_wk": {
-      "trades": 86,
-      "wins": 52,
-      "gross_win": 4.580600000000001,
+      "trades": 88,
+      "wins": 54,
+      "gross_win": 4.719400000000001,
       "gross_loss": -12.856400000000002,
-      "net": -8.2758,
-      "win_rate": 60.5,
-      "profit_factor": 0.36,
-      "net_after_tax": -8.2758
+      "net": -8.137,
+      "win_rate": 61.4,
+      "profit_factor": 0.37,
+      "net_after_tax": -8.137
     },
     "long_strangle_wk": {
       "trades": 2,
@@ -6694,14 +6706,14 @@
       "net_after_tax": -8.6492
     },
     "broken_wing_butterfly_wk": {
-      "trades": 55,
+      "trades": 56,
       "wins": 12,
       "gross_win": 2.8883,
-      "gross_loss": -10.177399999999999,
-      "net": -7.2891,
-      "win_rate": 21.8,
+      "gross_loss": -10.394499999999999,
+      "net": -7.5062,
+      "win_rate": 21.4,
       "profit_factor": 0.28,
-      "net_after_tax": -7.2891
+      "net_after_tax": -7.5062
     }
   }
 }
