@@ -438,3 +438,30 @@ Lessons:
 - ✅ iron_condor: 859 trades, PF 4.03, net 37.933 — working; keep and consider more weight.
 - ⚠️ 270 trade(s) hit ~max loss — review whether entries were too close to events or wings too narrow (docs/03).
 - 🕒 Best entry hours (UTC): 05 (89.3%), 04 (86.5%)
+
+
+## 2026-12-13 — learning review
+Overall: 1661 trades, win 67.1%, PF 1.18, net 33.6165.
+
+Per strategy:
+- iron_condor: 878 trades, win 95.1%, PF 4.08, net 39.0372
+- gold_ema: 15 trades, win 46.7%, PF 1.32, net 35.5604
+- long_strangle_wk: 2 trades, win 0.0%, PF 0.0, net -0.7014
+- long_strangle: 92 trades, win 1.1%, PF 0.01, net -4.3586
+- cheap_strangle: 118 trades, win 0.0%, PF 0.0, net -5.6094
+- butterfly: 76 trades, win 6.6%, PF 0.08, net -6.0698
+- broken_wing_butterfly_wk: 56 trades, win 21.4%, PF 0.28, net -7.5062
+- iron_condor_wk: 88 trades, win 61.4%, PF 0.37, net -8.137
+- broken_wing_butterfly: 336 trades, win 59.8%, PF 0.62, net -8.5987
+
+Lessons:
+- ❌ broken_wing_butterfly: 336 trades, PF 0.62, net -8.5987 — losing after fees. Tighten its trigger or retire it.
+- ❌ iron_condor_wk: 88 trades, PF 0.37, net -8.137 — losing after fees. Tighten its trigger or retire it.
+- ❌ broken_wing_butterfly_wk: 56 trades, PF 0.28, net -7.5062 — losing after fees. Tighten its trigger or retire it.
+- ❌ butterfly: 76 trades, PF 0.08, net -6.0698 — losing after fees. Tighten its trigger or retire it.
+- ❌ cheap_strangle: 118 trades, PF 0.0, net -5.6094 — losing after fees. Tighten its trigger or retire it.
+- ❌ long_strangle: 92 trades, PF 0.01, net -4.3586 — losing after fees. Tighten its trigger or retire it.
+- ✅ gold_ema: 15 trades, PF 1.32, net 35.5604 — working; keep and consider more weight.
+- ✅ iron_condor: 878 trades, PF 4.08, net 39.0372 — working; keep and consider more weight.
+- ⚠️ 278 trade(s) hit ~max loss — review whether entries were too close to events or wings too narrow (docs/03).
+- 🕒 Best entry hours (UTC): 05 (89.3%), 02 (86.3%)
