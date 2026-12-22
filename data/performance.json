@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T21:03:37.941205",
-  "open_positions": 10,
-  "total_settled": 1734,
+  "updated": "2026-12-22T21:35:32.737813",
+  "open_positions": 7,
+  "total_settled": 1737,
   "equity_curve": [
     {
       "date": "2026-08-04",
@@ -6921,23 +6921,35 @@
     },
     {
       "date": "2026-12-22",
-      "equity": 35.1923
+      "equity": 35.1832
     },
     {
       "date": "2026-12-22",
-      "equity": 35.2278
+      "equity": 35.2358
     },
     {
       "date": "2026-12-22",
-      "equity": 35.1701
+      "equity": 35.2713
     },
     {
       "date": "2026-12-22",
-      "equity": 35.2576
+      "equity": 35.2136
     },
     {
       "date": "2026-12-22",
-      "equity": 35.2776
+      "equity": 35.3011
+    },
+    {
+      "date": "2026-12-22",
+      "equity": 35.3211
+    },
+    {
+      "date": "2026-12-22",
+      "equity": 34.7288
+    },
+    {
+      "date": "2026-12-22",
+      "equity": 34.6237
     }
   ],
   "strategies": {
@@ -6972,14 +6984,14 @@
       "net_after_tax": -6.2447
     },
     "iron_condor_wk": {
-      "trades": 93,
-      "wins": 58,
-      "gross_win": 5.048400000000001,
+      "trades": 94,
+      "wins": 59,
+      "gross_win": 5.091900000000001,
       "gross_loss": -13.042800000000003,
-      "net": -7.9944,
-      "win_rate": 62.4,
+      "net": -7.9509,
+      "win_rate": 62.8,
       "profit_factor": 0.39,
-      "net_after_tax": -7.9944
+      "net_after_tax": -7.9509
     },
     "long_strangle_wk": {
       "trades": 2,
@@ -7002,14 +7014,14 @@
       "net_after_tax": 24.8923
     },
     "iron_condor": {
-      "trades": 918,
+      "trades": 920,
       "wins": 873,
       "gross_win": 53.76179999999999,
-      "gross_loss": -13.417499999999999,
-      "net": 40.3443,
-      "win_rate": 95.1,
-      "profit_factor": 4.01,
-      "net_after_tax": 28.241
+      "gross_loss": -14.114899999999999,
+      "net": 39.6469,
+      "win_rate": 94.9,
+      "profit_factor": 3.81,
+      "net_after_tax": 27.7528
     },
     "broken_wing_butterfly": {
       "trades": 357,
