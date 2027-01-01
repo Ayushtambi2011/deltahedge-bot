@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T18:32:13.086091",
-  "open_positions": 4,
-  "total_settled": 1803,
+  "updated": "2027-01-01T19:07:46.567607",
+  "open_positions": 3,
+  "total_settled": 1804,
   "equity_curve": [
     {
       "date": "2026-08-04",
@@ -7209,11 +7209,15 @@
     },
     {
       "date": "2027-01-01",
-      "equity": 35.5619
+      "equity": 35.5588
     },
     {
       "date": "2027-01-01",
-      "equity": 35.6029
+      "equity": 35.6537
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 35.6947
     }
   ],
   "strategies": {
@@ -7248,14 +7252,14 @@
       "net_after_tax": -6.2447
     },
     "iron_condor_wk": {
-      "trades": 99,
-      "wins": 63,
-      "gross_win": 5.256200000000001,
+      "trades": 100,
+      "wins": 64,
+      "gross_win": 5.348000000000001,
       "gross_loss": -13.338000000000003,
-      "net": -8.0818,
-      "win_rate": 63.6,
-      "profit_factor": 0.39,
-      "net_after_tax": -8.0818
+      "net": -7.99,
+      "win_rate": 64.0,
+      "profit_factor": 0.4,
+      "net_after_tax": -7.99
     },
     "long_strangle_wk": {
       "trades": 2,
